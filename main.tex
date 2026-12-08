@@ -1,0 +1,168 @@
+\documentclass[11pt,letterpaper]{article}
+% Insert the authors' names, affiliations and correspondence here before submission.
+\usepackage[margin=0.92in,top=0.83in,bottom=0.87in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Local probes of the filling momentum in one-dimensional Fermi gases},pdfauthor={}}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\setlength{\textfloatsep}{13pt plus 2pt minus 2pt}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Local probes of the filling momentum\\[3pt] in one-dimensional Fermi gases\par}
+\end{center}
+\begin{abstract}
+In a periodic spinless chain at filling $\nu$, a twist produces a low-energy state at crystal momentum $Q=2\pi\nu$. We ask which local observables carry spectral weight there. In a quarter-filled chain with two Fermi pockets, the energy of an explicit twisted state at $Q=\pi/2$ vanishes as $1/L$, while the density threshold is exactly $2\sqrt{2}\,t_2$ and the equal-time density structure factor is constant in a neighborhood of $Q$. The positive density threshold and static plateau persist for an open interval of nearest-neighbor hopping. We prove an operator selection rule for a family with $m$ pockets. At irrational filling, or at rational filling with reduced denominator at least $2m$, low-energy weight at $Q$ requires at least $m$ particle-hole pairs. A product of densities on $m$ consecutive sites attains this bound. A local unitary transformation also yields correlated-hopping chains with the same density response. These examples specify which additional operator information is needed to infer a density singularity from a filling constraint.
+\end{abstract}
+
+\section{Filling and spectral weight}
+
+What would a density measurement see at the momentum selected by the one-dimensional filling theorem? For a translation-invariant ring of $L$ sites with short-range hopping, conserved particle number $N$, and filling $\nu=N/L$, the Lieb-Schultz-Mattis twist \cite{lsm,yoa} shifts the total crystal momentum by $Q=2\pi\nu$ modulo $2\pi$. Under the hypotheses of Yamanaka, Oshikawa, and Affleck (YOA), and for noninteger filling, the shifted sector contains an orthogonal state within $O(L^{-1})$ of the ground state \cite{yoa,tasaki}. On p. 1111, Ref. \cite{yoa} infers a density-correlation singularity at this wave vector and then discusses bosonization about a single pair of Fermi points. Our question concerns the stated class of short-range chains when the occupied set has several components.
+
+There are direct precedents for both parts of this question. Gagliardini, Haas, and Rice illustrate how a twist transfers one particle across each occupied channel of a free ladder \cite{ghr}. Emery, Kivelson, and Zachar express the filling momentum as an integer combination of elementary gapless wave vectors \cite{ekz}. Krokhmalskii and collaborators derive the one-particle-hole continuum of the density response for the same two-harmonic free dispersion used below \cite{kds}. Oshikawa's higher-dimensional flux argument uses a separate low-energy input to infer a Fermi volume \cite{osh}. Related dimer and trimer probes have been shown to select different particle-hole continua in a transverse XX chain \cite{dimer}. Here we use the single-chain problem to determine the minimum number of particle-hole pairs a local probe must create and give an observable that attains it.
+
+We set the lattice spacing and $\hbar$ to one, take zero temperature, and measure all momenta modulo $2\pi$. The density component $\rho_q=\sum_j e^{iqj}(n_j-\nu)$ transfers momentum $q$ in our convention. For a ground state $|0\rangle$ and excited states $|\alpha\rangle$, define
+
+\begin{equation}
+S(q,\omega)=\frac{1}{L}\sum_{\alpha}|\langle\alpha|\rho_q|0\rangle|^2\,\delta(\omega-E_\alpha+E_0),\qquad S(q)=\int_0^\infty S(q,\omega)\,d\omega.
+\label{eq:1}
+\end{equation}
+
+We call the infimum of the positive-frequency support of this spectral measure the density threshold $\Delta_\rho(q)$. The many-body sector minimum instead ranges over all states with relative momentum $q$. A strict separation between the two quantities is observable in a density spectrum.
+
+\section{An exact two-pocket example}
+
+Consider spinless fermions with real nearest- and next-nearest-neighbor hopping on a ring. The momentum-space Hamiltonian is $H=\sum_k\varepsilon(k)c_k^\dagger c_k$, with
+
+\begin{equation}
+\varepsilon(k)=-2t_1\cos k-2t_2\cos(2k),\qquad t_2>0,\qquad \nu=\frac{1}{4}.
+\label{eq:2}
+\end{equation}
+
+At $t_1=0$ the occupied set $F$ consists of two arcs centered at $0$ and $\pi$, each with half-width $\pi/8$. The chemical potential is $\mu=-\sqrt{2}\,t_2$. On the periodic closed shells $L=16s+8$, each pocket occupies $2s+1$ consecutive momenta. A twist translates all occupied momenta by $\delta k=2\pi/L$. Each pocket loses its leftmost orbital and gains the orbital just past its right edge. The transfer in each pocket is $(2s+1)\delta k=\pi/4$. Since the Hamiltonian is diagonal in the occupation basis, the twisted determinant is an exact eigenstate. Subtraction of the two endpoint energies in each pocket gives
+
+\begin{equation}
+P_{\mathrm{tw}}-P_0=\frac{\pi}{2},\qquad E_{\mathrm{tw}}-E_0=4\sqrt{2}\,t_2\sin(2\pi/L).
+\label{eq:3}
+\end{equation}
+
+For a Slater determinant, an on-site density Fourier component creates at most one particle-hole pair. With $n(k)$ the indicator of $F$, the thermodynamic equal-time result follows by Wick contraction \cite{kds},
+
+\begin{equation}
+S(q)=\int_{-\pi}^{\pi}\frac{dk}{2\pi}\,n(k)[1-n(k+q)]=\nu-\frac{|F\,\cap\,(F-q)|}{2\pi}.
+\label{eq:4}
+\end{equation}
+
+Here $|\cdot|$ denotes arc length. For $\pi/4<q<3\pi/4$ the two sets are disjoint, giving $S(q)=1/4$ throughout the interval. At its center, $\varepsilon(k+Q)=-\varepsilon(k)$, so the minimum energy transferred by the density is $-2\mu=2\sqrt{2}\,t_2$. The full line shape follows by integrating $\delta(\omega-4t_2\cos 2k)$ over both pockets. Inside its support it is
+
+\begin{equation}
+S(Q,\omega)=\frac{1}{\pi\sqrt{16t_2^2-\omega^2}},\qquad 2\sqrt{2}\,t_2<\omega<4t_2.
+\label{eq:5}
+\end{equation}
+
+It vanishes outside that interval and integrates to $1/4$. The finite lower edge of (5) coexists with the vanishing energy in (3). The two-pair Slater determinant is orthogonal to every one-pair determinant in $\rho_Q|0\rangle$.
+
+\section{Connecting the two sublattices}
+
+Nearest-neighbor hopping connects the even and odd sublattices. A momentum shift by $\pi$ reverses the sign of $t_1$, so take $t_1\geq0$. Let $a$ and $b$ be the half-widths of the occupied arcs about $0$ and $\pi$, with $a\geq b$. Fixed filling and equality of the endpoint energies give
+
+\begin{equation}
+a+b=\frac{\pi}{4},\qquad \frac{t_1}{t_2}=2(\cos b-\cos a).
+\label{eq:6}
+\end{equation}
+
+The right side increases from zero at $a=b=\pi/8$ to $2-\sqrt{2}$ at $b=0$. Thus both pockets exist for $|t_1|/t_2<2-\sqrt{2}$. On the positive half of the Brillouin zone, neither an intrapocket nor an interpocket overlap is possible in the interval
+
+\begin{equation}
+2a<q<\pi-a-b=\frac{3\pi}{4}.
+\label{eq:7}
+\end{equation}
+
+Since $a<\pi/4$, this open interval contains $Q$. Equation (4) again gives $S(q)=1/4$. There is also a strictly positive density threshold throughout (7). The compact sets $\overline{F}$ and $\overline{F}-q$ are disjoint. For every occupied $k$, $\varepsilon(k)\leq\mu<\varepsilon(k+q)$, and continuity gives a strictly positive minimum of the energy difference. At the pocket-closing endpoint $2a=Q$ this argument ceases to apply.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\linewidth]{two-pocket.pdf}
+\caption{Density response and twist energy at quarter filling. (a) The thermodynamic interval-overlap result (lines) and direct momentum counts for $L=4104$ (symbols). The vertical line marks $Q$. (b) At $t_1=0$, orbital energy differences on nine closed shells follow (3) and the finite-size density threshold $4t_2\cos(\pi/4-2\pi/L)$. The horizontal asymptote is $2\sqrt{2}\,t_2$. The twist energy bounds the sector minimum from above.}
+\label{fig:two}\end{figure}
+
+For example, $t_1/t_2=0.3$ gives $2a/\pi=0.37558042$ and a plateau up to $q/\pi=0.75$. The symbols in Fig. 1 are independent finite-grid sums or endpoint energy differences. The largest absolute error in the $t_1=0$ energy comparisons is below $4\times10^{-15}t_2$.
+
+\section{Minimum number of particle-hole pairs}
+
+Consider the range-$m$ hopping chain $\varepsilon_m(k)=-2t\cos(mk)$ with $t>0$, integer $m\geq2$, and $0<\nu<1$. Its $m$ occupied arcs have left and right Fermi points
+
+\begin{equation}
+K_{h,\pm}=\frac{2\pi h}{m}\,\pm\,\frac{\pi\nu}{m},\qquad h=0,\ldots,m-1.
+\label{eq:8}
+\end{equation}
+
+Take a translation sum of a finite-support, number-conserving operator, with its Fourier component at momentum $q$. Say it has order at most $r$ if every normally ordered term contains at most $r$ creation and $r$ annihilation operators in the original lattice fermions. Acting on the ground-state determinant it creates at most $r$ particle-hole pairs. This definition includes hopping bilinears of any fixed range as well as products of on-site densities.
+
+\textbf{Proposition.} If $\nu$ is irrational, or if $\nu=p/d$ in lowest terms with $d\geq2m$, every probe of order $r<m$ has zero spectral weight at sufficiently small positive energies in a neighborhood of $Q=2\pi\nu$. The Fourier component of $B_j=\prod_{\ell=0}^{m-1}n_{j+\ell}$ has positive spectral weight arbitrarily close to zero at $Q$. Thus $m$ is the minimum order for this family at these fillings.
+
+\textit{Proof.} The excitation energy of any finite set of pairs is the sum of the nonnegative distances of its particles and holes from the chemical potential. If this sum approaches zero, every momentum must approach a Fermi point. Equation (8) places every possible limiting transfer of at most $r$ pairs in the finite set
+
+\begin{equation}
+\mathcal{D}_r=\left\{\frac{2\pi}{m}(\ell+s\nu)\ \mathrm{mod}\ 2\pi\,:\ \ell=0,\ldots,m-1,\quad s=-r,\ldots,r\right\}.
+\label{eq:9}
+\end{equation}
+
+Membership of $Q$ in this set requires $(m-s)\nu$ to be an integer. For $r<m$ one has $1\leq m-s\leq 2m-1$. Both filling hypotheses exclude membership. Compactness of the particle and hole momentum domains gives a uniform positive energy bound on a closed neighborhood of $Q$ disjoint from $\mathcal{D}_r$. The argument is in the thermodynamic limit and covers any approach to an irrational filling through finite rings.
+
+To attain the bound, move one particle from the left endpoint to the right endpoint in each pocket. The $m$ transfers sum to $Q$. For $B_q=L^{-1/2}\sum_j e^{iqj}B_j$, the absolute value of its matrix element to a determinant with exactly $m$ distinct holes $h_i$ and $m$ distinct particles $p_i$, with the required total momentum, is
+
+\begin{equation}
+L^{1/2-m}\left|\det[e^{i\ell h_i}]_{\ell i}\,\det[e^{-i\ell p_i}]_{\ell i}\right|,\qquad \ell=0,\ldots,m-1.
+\label{eq:10}
+\end{equation}
+
+This follows by Fourier expanding the consecutive-site product and antisymmetrizing the particle and hole labels separately. At the endpoint configuration each determinant is a discrete Fourier determinant up to phases, with modulus $m^{m/2}$. The resulting matrix element has a nonzero coefficient in a whole neighborhood of the endpoints.
+
+A single finite-ring matrix element tends to zero, so it is important to check the continuum weight. Put each particle a distance $x_i>0$ beyond a right endpoint and each hole a distance $y_i>0$ inside a left endpoint. Fixing $q=Q$ imposes $\sum_i x_i=\sum_i y_i$. The energy to leading order is $v\sum_i(x_i+y_i)$ with $v=2tm\sin(\pi\nu)>0$. Fixing momentum and energy leaves two simplices, each with volume proportional to $(\omega/2v)^{m-1}$. With the nonzero form factor in (10), this channel contributes $C\omega^{2m-2}[1+o(1)]$ to the spectral density as $\omega$ decreases to zero, with $C>0$. Other channels can add weight. For the original example, the nearest-neighbor product $n_jn_{j+1}$ already has a two-pair contribution proportional to $\omega^2$ at $Q=\pi/2$.
+
+The lower bound also survives sufficiently small changes of the hopping amplitudes at fixed filling. Every Fermi point in (8) is simple. Under a sufficiently small finite-range dispersion perturbation in the $C^1$ norm, the same $m$ pockets persist and their endpoints vary continuously. The finitely many endpoint sums with fewer than $m$ pairs remain separated from $Q$. One left-to-right transfer in each pocket still sums to the total occupied length $2\pi\nu$, and the two endpoint determinants stay nonzero. This gives connected chains with the same minimum order by turning on sufficiently small nearest-neighbor hopping.
+
+\section{An interacting realization with the same density response}
+
+Density-dependent hopping phases admit exact unitary constructions in one dimension \cite{schulz}. The free-chain density calculation here gives an exact result for a local correlated-hopping Hamiltonian. On the range-two chain with $t_1=0$, set $W_\theta=\exp(i\theta\sum_j n_j n_{j+1})$ and $H_\theta=W_\theta H W_\theta^\dagger$. The terms generating $W_\theta$ commute. Its action on a hopping operator is
+
+\begin{equation}
+W_\theta c_{j+2}^\dagger c_j W_\theta^\dagger=e^{i\theta(n_{j+3}-n_{j-1})}c_{j+2}^\dagger c_j.
+\label{eq:11}
+\end{equation}
+
+The contribution of their common neighbor cancels from the phase. At $\theta=\pi$ the hopping changes sign when the two outer-site occupations differ. The resulting Hamiltonian is interacting in the original fermions, real, local, number conserving, and invariant under translation and inversion. Each density, each density product, and the twist commute with $W_\theta$. Applying $W_\theta$ to all eigenstates therefore preserves their energies, all density spectral weights, and the twist momentum. This is an exactly unitarily equivalent family. Generic interactions can mix different pair sectors and require a separate analysis.
+
+The same conjugation can be applied with $t_1$ in the two-pocket regime, $0<|t_1|/t_2<2-\sqrt{2}$. For a nearest-neighbor hop $c_{j+1}^\dagger c_j$ the dressing phase is $e^{i\theta(n_{j+2}-n_{j-1})}$. This gives a connected correlated-hopping model with the positive density threshold and static plateau of Sec. 3.
+
+\section{Discussion}
+
+The density spectrum can have a positive threshold over a finite momentum interval even though a twist produces a gapless many-body sequence at its center. The deciding information is the relation between the probe and the distinct Fermi endpoints. For one occupied interval, a density bilinear can span the interval. For several intervals, filling fixes the sum of their widths, while a single bilinear transfers a difference of two endpoint momenta. Equations (8)--(10) quantify how many such transfers must be combined in one family and identify a local observable that measures them. The plateau in (7) gives a connected one-chain example in which the distinction can be read off from an equal-time correlator.
+
+\textit{Reproducibility.} The accompanying scripts generate Fig. 1 from single-particle momentum grids and verify the endpoint arithmetic, local form factors, and density spectral equivalence on finite rings. The inputs are the Hamiltonians and fillings specified above. All reported values are analytical results or computed finite-system checks.
+
+\begin{thebibliography}{9}
+\bibitem{lsm}
+\href{https://doi.org/10.1016/0003-4916(61)90115-4}{E. Lieb, T. Schultz, and D. Mattis, Two soluble models of an antiferromagnetic chain, Ann. Phys. 16, 407--466 (1961).}
+\bibitem{yoa}
+\href{https://doi.org/10.1103/PhysRevLett.79.1110}{M. Yamanaka, M. Oshikawa, and I. Affleck, Nonperturbative approach to Luttinger's theorem in one dimension, Phys. Rev. Lett. 79, 1110--1113 (1997).}
+\bibitem{tasaki}
+\href{https://doi.org/10.1007/s10955-017-1946-0}{H. Tasaki, Lieb--Schultz--Mattis theorem with a local twist for general one-dimensional quantum systems, J. Stat. Phys. 170, 653--671 (2018).}
+\bibitem{ghr}
+\href{https://doi.org/10.1103/PhysRevB.58.9603}{P. Gagliardini, S. Haas, and T. M. Rice, Generalization of the Luttinger theorem for fermionic ladder systems, Phys. Rev. B 58, 9603--9606 (1998).}
+\bibitem{ekz}
+\href{https://doi.org/10.1103/PhysRevB.59.15641}{V. J. Emery, S. A. Kivelson, and O. Zachar, Classification and stability of phases of the multicomponent one-dimensional electron gas, Phys. Rev. B 59, 15641--15653 (1999).}
+\bibitem{kds}
+\href{https://doi.org/10.1103/PhysRevB.77.174404}{T. Krokhmalskii, O. Derzhko, J. Stolze, and T. Verkholyak, Dynamic properties of the spin-1/2 XY chain with three-site interactions, Phys. Rev. B 77, 174404 (2008).}
+\bibitem{osh}
+\href{https://doi.org/10.1103/PhysRevLett.84.3370}{M. Oshikawa, Topological approach to Luttinger's theorem and the Fermi surface of a Kondo lattice, Phys. Rev. Lett. 84, 3370--3373 (2000).}
+\bibitem{dimer}
+\href{https://doi.org/10.1103/PhysRevB.71.104432}{O. Derzhko, T. Krokhmalskii, J. Stolze, and G. Müller, Dimer and trimer fluctuations in the s = 1/2 transverse XX chain, Phys. Rev. B 71, 104432 (2005).}
+\bibitem{schulz}
+\href{https://doi.org/10.1103/PhysRevLett.80.1924}{H. J. Schulz and B. S. Shastry, A new class of exactly solvable interacting fermion models in one dimension, Phys. Rev. Lett. 80, 1924 (1998).}
+\end{thebibliography}
+\end{document}

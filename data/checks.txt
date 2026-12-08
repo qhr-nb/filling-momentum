@@ -1,0 +1,4 @@
+t1/t2=0.0, L=4104: a/pi=0.125000000, b/pi=0.125000000, plateau S(q*)=0.250000000, max |S_L-S_inf|=1.388e-16, lower bound on density threshold/t2=2.828427125
+t1/t2=0.3, L=4104: a/pi=0.187790210, b/pi=0.062209790, plateau S(q*)=0.250000000, max |S_L-S_inf|=1.506e-04, lower bound on density threshold/t2=0.675464478
+L=[24, 40, 72, 136, 264, 520, 1032, 2056, 4104]: max |numerical-exact| for twist, density energies = 2.970e-15, 1.776e-15 (t2 units)
+At L=4104: L*twist/t2=35.543049620, target 8*pi*sqrt(2)=35.543063505; density threshold/t2=2.832754103, target 2*sqrt(2)=2.828427125
