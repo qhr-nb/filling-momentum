@@ -4,6 +4,8 @@
 
 Which measurements can see a low-energy state at the momentum fixed by particle filling? In a quarter-filled chain with two Fermi pockets, a twist excitation at that momentum has energy proportional to the inverse ring length, while the density response has a finite threshold. The paper gives an exact example, determines how many particle-hole pairs a local probe needs in a family of chains with multiple pockets, and constructs a probe that reaches this minimum.
 
+Section 6 compares the many-body twist momentum with density and single-electron correlations in a spin-1/2 Kondo–Heisenberg chain. It uses numerical results from the cited studies at conduction-electron filling 7/8 and Kondo and Heisenberg couplings both equal to twice the hopping.
+
 ## Build the manuscript
 
 Compile `main.tex` twice with pdfLaTeX. Keep `two-pocket.pdf` beside the source. The references and their DOI links are included in the TeX file.

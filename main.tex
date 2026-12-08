@@ -16,6 +16,7 @@
 \end{center}
 \begin{abstract}
 In a periodic spinless chain at filling $\nu$, a twist produces a low-energy state at crystal momentum $Q=2\pi\nu$. We ask which local observables carry spectral weight there. In a quarter-filled chain with two Fermi pockets, the energy of an explicit twisted state at $Q=\pi/2$ vanishes as $1/L$, while the density threshold is exactly $2\sqrt{2}\,t_2$ and the equal-time density structure factor is constant in a neighborhood of $Q$. The positive density threshold and static plateau persist for an open interval of nearest-neighbor hopping. We prove an operator selection rule for a family with $m$ pockets. At irrational filling, or at rational filling with reduced denominator at least $2m$, low-energy weight at $Q$ requires at least $m$ particle-hole pairs. A product of densities on $m$ consecutive sites attains this bound. A local unitary transformation also yields correlated-hopping chains with the same density response. These examples specify which additional operator information is needed to infer a density singularity from a filling constraint.
+For a spin-$1/2$ Kondo--Heisenberg chain, we compare the twist prediction with numerical studies that resolve the predicted wave vector in density correlations and find no single-electron peak at the corresponding large Fermi momentum.
 \end{abstract}
 
 \section{Filling and spectral weight}
@@ -139,13 +140,34 @@ The contribution of their common neighbor cancels from the phase. At $\theta=\pi
 
 The same conjugation can be applied with $t_1$ in the two-pocket regime, $0<|t_1|/t_2<2-\sqrt{2}$. For a nearest-neighbor hop $c_{j+1}^\dagger c_j$ the dressing phase is $e^{i\theta(n_{j+2}-n_{j-1})}$. This gives a connected correlated-hopping model with the positive density threshold and static plateau of Sec. 3.
 
+\section{The Kondo--Heisenberg chain}
+\label{sec:kondo}
+
+On p.~1113, YOA interpret a low-energy momentum as evidence for a large filled Fermi sea at any nonzero Kondo coupling \cite{yoa}. Their lattice model has one localized spin $\mathbf S_j$ of magnitude $1/2$ per site and spinful conduction electrons with spin density $\mathbf s_j=\tfrac12 c^\dagger_{j\alpha}\boldsymbol{\sigma}_{\alpha\beta}c_{j\beta}$ (summed spin indices). Its Hamiltonian is
+\begin{equation}
+H=-t\sum_{j,\sigma}(c^\dagger_{j+1,\sigma}c_{j,\sigma}+\mathrm{h.c.})
+  +J_K\sum_j\mathbf s_j\cdot\mathbf S_j
+  +J_H\sum_j\mathbf S_j\cdot\mathbf S_{j+1}.
+\label{eq:kondo}
+\end{equation}
+Let $\nu_c=N_c/L$ denote the conduction-electron filling. On a ring the twist $U=\exp[(2\pi i/L)\sum_j j Q_j]$ has integer-valued local generator $Q_j=n_{j\uparrow}+S_j^z+\tfrac12$. The on-site spin flip $s_j^+S_j^-$ raises $n_{j\uparrow}$ and lowers $S_j^z$ by the same amount, so the Kondo exchange is invariant. At zero total magnetization, $\sum_j Q_j=(N_c+L)/2$. Translation therefore gives the relative momentum
+\begin{equation}
+q_*=\frac{2\pi}{L}\sum_j Q_j=\pi(\nu_c+1)\pmod{2\pi}.
+\label{eq:kondo-twist}
+\end{equation}
+The short-range hopping and spin exchange give the usual $O(L^{-1})$ variational energy bound \cite{yoa}. For $q_*\ne 0$ the shifted state is orthogonal to the ground state. This fixes a momentum in the sector with unchanged electron number. Identifying a single-electron Fermi point at $k_F^*=\pi(\nu_c+1)/2$ requires information about the electron Green function.
+
+At $\nu_c=7/8$ and $J_K=J_H=2t$, Eq.~\eqref{eq:kondo-twist} gives $q_*=15\pi/8\equiv-\pi/8$. The proposed single-electron momentum is $k_F^*=15\pi/16$. Berg, Fradkin, and Kivelson found a growing peak at $|q_*|=\pi/8$ in the Fourier transform of the boundary-induced electron density on open chains of 32, 64, and 128 sites \cite[Fig.~3(a)]{bfk}. At the same parameters, an infinite-chain density-matrix renormalization group study by Hirose, Furuya, and Tada found this wave vector in the bulk density correlations \cite{hft}. In the equal-time single-electron correlator $G(r)=\langle c^\dagger_{j+r,\sigma}c_{j,\sigma}\rangle$, they resolved oscillations near $0.44\pi$ and $0.56\pi$ and no peak at $15\pi/16$. A weaker singularity at $k_F^*$ remains possible at their numerical resolution.
+
+An analytical example explains how the extra $\pi$ can enter a correlation function. In a weak-coupling limit of the Kondo--Heisenberg chain, Zachar and Tsvelik identified a composite density wave formed from the conduction-electron spin density at $\pi\nu_c$ and the staggered local-spin field at $\pi$. Their product has power-law correlations at $\pi\nu_c+\pi$ \cite[Eq.~(19)]{zt}. This mechanism realizes the many-body count without requiring a single-electron singularity at $k_F^*$. The numerical comparison above concerns finite $J_H>0$. Establishing the single-electron response of the pure Kondo lattice at $J_H=0$ requires a separate calculation.
+
 \section{Discussion}
 
 The density spectrum can have a positive threshold over a finite momentum interval even though a twist produces a gapless many-body sequence at its center. The deciding information is the relation between the probe and the distinct Fermi endpoints. For one occupied interval, a density bilinear can span the interval. For several intervals, filling fixes the sum of their widths, while a single bilinear transfers a difference of two endpoint momenta. Equations (8)--(10) quantify how many such transfers must be combined in one family and identify a local observable that measures them. The plateau in (7) gives a connected one-chain example in which the distinction can be read off from an equal-time correlator.
 
-\textit{Reproducibility.} The accompanying scripts generate Fig. 1 from single-particle momentum grids and verify the endpoint arithmetic, local form factors, and density spectral equivalence on finite rings. The inputs are the Hamiltonians and fillings specified above. All reported values are analytical results or computed finite-system checks.
+\textit{Reproducibility.} The accompanying scripts generate Fig. 1 from single-particle momentum grids and verify the endpoint arithmetic, local form factors, and density spectral equivalence on finite rings. The inputs are the Hamiltonians and fillings specified above. The numerical results for the Kondo--Heisenberg chain in Sec.~\ref{sec:kondo} come from Refs.~\cite{bfk,hft}.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{lsm}
 \href{https://doi.org/10.1016/0003-4916(61)90115-4}{E. Lieb, T. Schultz, and D. Mattis, Two soluble models of an antiferromagnetic chain, Ann. Phys. 16, 407--466 (1961).}
 \bibitem{yoa}
@@ -164,5 +186,11 @@ The density spectrum can have a positive threshold over a finite momentum interv
 \href{https://doi.org/10.1103/PhysRevB.71.104432}{O. Derzhko, T. Krokhmalskii, J. Stolze, and G. Müller, Dimer and trimer fluctuations in the s = 1/2 transverse XX chain, Phys. Rev. B 71, 104432 (2005).}
 \bibitem{schulz}
 \href{https://doi.org/10.1103/PhysRevLett.80.1924}{H. J. Schulz and B. S. Shastry, A new class of exactly solvable interacting fermion models in one dimension, Phys. Rev. Lett. 80, 1924 (1998).}
+\bibitem{bfk}
+\href{https://doi.org/10.1103/PhysRevLett.105.146403}{E. Berg, E. Fradkin, and S. A. Kivelson, Pair-density-wave correlations in the Kondo-Heisenberg model, Phys. Rev. Lett. 105, 146403 (2010).}
+\bibitem{hft}
+\href{https://doi.org/10.1103/ytny-539d}{Y. Hirose, S. C. Furuya, and Y. Tada, Evidence for interior-gap pair density wave state in Kondo-Heisenberg chains, Phys. Rev. B 114, 154506 (2026).} \href{https://arxiv.org/html/2604.27440v1\#S3.SS1}{See also Figs.~4--6 in arXiv:2604.27440v1.}
+\bibitem{zt}
+\href{https://doi.org/10.1103/PhysRevB.64.033103}{O. Zachar and A. M. Tsvelik, One-dimensional electron gas interacting with a Heisenberg spin-$1/2$ chain, Phys. Rev. B 64, 033103 (2001).}
 \end{thebibliography}
 \end{document}
